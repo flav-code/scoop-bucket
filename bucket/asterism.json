@@ -1,13 +1,13 @@
 {
   "##": "Scoop unpacks the installer instead of running it. Without uninstall.exe the app leaves its updates to Scoop.",
-  "version": "0.1.24",
+  "version": "0.1.25",
   "description": "See every AI coding agent session on your machine at once",
   "homepage": "https://github.com/flav-code/asterism",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/flav-code/asterism/releases/download/v0.1.24/Asterism-0.1.24-windows-x64-setup.exe#/dl.7z",
-      "hash": "a6e454e9a590f1c18f0b86cbc62dd5c2f252e918755a4bcc4ddc134860cdde6a"
+      "url": "https://github.com/flav-code/asterism/releases/download/v0.1.25/Asterism-0.1.25-windows-x64-setup.exe#/dl.7z",
+      "hash": "1d52196f7e4b9afa70504242f0c8799c7f8011f3d04ededf5089ec2a535c5b93"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\[NSIS].nsi\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
